@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JABEELE | Bida Ang Saya!</title>
+
+    <!-- Google Fonts & Font Awesome Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header class="navbar">
+        <div class="logo">
+            <i class="fa-solid fa-burger"></i> JABEELE
+        </div>
+
+        <nav id="nav-menu">
+            <a href="#home" class="active"><i class="fa-solid fa-house"></i> Home</a>
+            <a href="#menu"><i class="fa-solid fa-utensils"></i> Menu</a>
+            <a href="#owner"><i class="fa-solid fa-user-astronaut"></i> About Us</a>
+            <a href="#find-us"><i class="fa-solid fa-location-dot"></i> Find Us</a>
+        </nav>
+
+        <div class="menu-toggle" id="mobile-menu">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="container">
+
+        <!-- Home Section -->
+        <section id="home" class="content-section active">
+            <div class="hero">
+                <div class="badge">🐝 Welcome to Jabeele!</div>
+                <h1>Crispylicious, Juicylicious!</h1>
+                <p>Bringing you the happiest meals and your favorite fast-food cravings!</p>
+                <a href="#menu" class="btn order-btn" id="go-to-menu">
+                    <i class="fa-solid fa-cart-shopping"></i> Order Now
+                </a>
+            </div>
+        </section>
+
+        <!-- Menu Section -->
+        <section id="menu" class="content-section">
+            <h2>Our Bestsellers</h2>
+
+            <div class="product-grid">
+
+                <!-- Chicken -->
+                <div class="product-card">
+                    <div class="food-badge">Best Seller</div>
+                    <div class="img-placeholder">
+                        <img
+                            src="https://images.unsplash.com/photo-1626645738196-c2a7c87a8f58?auto=format&fit=crop&w=500&q=80"
+                            alt="Jabee Chicken"
+                            class="product-img"
+                        >
+                    </div>
+                    <h3>Jabee Siken</h3>
+                    <p>Crispy on the outside, juicy on the inside. Served with gravy!</p>
+                    <div class="price">₱180.00</div>
+                    <button class="card-btn">
+                        <i class="fa-solid fa-plus"></i> Add to Order
+                    </button>
+                </div>
+
+                <!-- Sweet Spaghetti: FIXED IMAGE -->
+                <div class="product-card">
+                    <div class="img-placeholder">
+                        <img
+                            src="https://images.unsplash.com/photo-1551892374-ecf8754cf8b0?auto=format&fit=crop&w=500&q=80"
+                            alt="Sweet Filipino Spaghetti"
+                            class="product-img"
+                            onerror="this.onerror=null; this.src='spaghetti.jpg';"
+                        >
+                    </div>
+                    <h3>Sampaghetti</h3>
+                    <p>Classic sweet-style spaghetti topped with ham and cheese.</p>
+                    <div class="price">₱95.00</div>
+                    <button class="card-btn">
+                        <i class="fa-solid fa-plus"></i> Add to Order
+                    </button>
+                </div>
+
+                <!-- Burger -->
+                <div class="product-card">
+                    <div class="img-placeholder">
+                        <img
+                            src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=500&q=80"
+                            alt="Jabee Burger"
+                            class="product-img"
+                        >
+                    </div>
+                    <h3>Jabee Borgar</h3>
+                    <p>100% pure beef patty with our secret special sauce.</p>
+                    <div class="price">₱60.00</div>
+                    <button class="card-btn">
+                        <i class="fa-solid fa-plus"></i> Add to Order
+                    </button>
+                </div>
+
+                <!-- Peach Mango Pie -->
+                <div class="product-card">
+                    <div class="img-placeholder">
+                        <img
+                            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT60E8AD-ox0yo3Wsi_jpRHmY6l2-sJeuy5-ee_qDiykA&s=10"
+                            alt="Peach Mango Pie"
+                            class="product-img"
+                        >
+                    </div>
+                    <h3>Peach Mango Pie</h3>
+                    <p>Crispy fried pastry shell filled with sweet peach and mango</p>
+                    <div class="price">₱45.00</div>
+                    <button class="card-btn">
+                        <i class="fa-solid fa-plus"></i> Add to Order
+                    </button>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section id="owner" class="content-section">
+            <h2>About Us</h2>
+            <p class="about-intro" style="text-align: center; margin-bottom: 2rem;">Meet the passionate team behind Jabeele!</p>
+
+            <div class="owner-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem;">
+                
+                <!-- Owner 1 -->
+                <div class="owner-profile">
+                    <div class="owner-image">
+                        <img
+                            src="https://instagram.fcgy2-1.fna.fbcdn.net/v/t51.82787-19/775446112_17934993468358885_6099278363666902630_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=f7ccc5&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy43MjAuQzMifQ%3D%3D&_nc_ohc=aBsJQxkh-ckQ7kNvwEnTYvr&_nc_oc=Adqe_5RUY6r0vyYe5Z6SvCL5OqjJH55Fc7YlQLk7gCgyInTE88FJqK6i4SJYt_dRdi4&_nc_zt=24&_nc_ht=instagram.fcgy2-1.fna&_nc_gid=C2bCacg9Yw5RKYVkIa9vRA&_nc_ss=7baaf&oh=00_AQMtQMfux3bGpgdRxTrhppNeoNl3kFdwwJt8JwJBNoV94w&oe=6AD8B75E"
+                            alt="Kyle O. Omba - Founder"
+                        >
+                        <p><strong>Kyle O. Omba</strong></p>
+                        <small>Founder & Managing Director</small>
+                    </div>
+
+                    <div class="owner-info">
+                        <h3>Hello I am Kyle!</h3>
+                        <p>I created Jabeele to share the joy of delicious, crispy fried chicken and sweet spaghetti with everyone.</p>
+                        <p class="tagline">
+                            <em>"Crispylicious meals served with a warm smile!"</em>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Owner 2 -->
+                <div class="owner-profile">
+                    <div class="owner-image">
+                        <img
+                            src="https://scontent.fcgy3-2.fna.fbcdn.net/v/t39.30808-1/744441101_1048660840952844_4764003692989688320_n.jpg?stp=c0.0.1512.1512a_dst-jpg_tt6&cstp=mx1512x1512&ctp=s200x200&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e99d92&_nc_eui2=AeG8nKVMdYt_nTSeHkriepMkRfzC2dMtGt9F_MLZ0y0a33eBYVF3_Jcn7-f137llgQ8H7WNAjkfs2GjztDiPr3Pg&_nc_ohc=NPSTpE4-yNwQ7kNvwH5pdxR&_nc_oc=Adofs1KApE6ccasI-A6Hr7fijfRuSb3oUUGLhMIVj7RazkX01lIiCITtaywUU_6p6nc&_nc_zt=24&_nc_ht=scontent.fcgy3-2.fna&_nc_gid=wD-UZEqP6P398y5juWLFHw&_nc_ss=7b2a8&oh=00_AQNwKT0bp2q-OOSQ5j54GY8iug3-GAdDE-VwuCdW3fngCg&oe=6AD92D9E"
+                            alt="Co-Founder of Jabeele"
+                        >
+                        <p><strong>Remar Roma</strong></p>
+                        <small>Co-Founder & Head Chef</small>
+                    </div>
+
+                    <div class="owner-info">
+                        <h3>Hello I am Remar!</h3>
+                        <p>I make sure every recipe brings the exact blend of sweetness, crunch, and happiness to your plate!</p>
+                        <p class="tagline">
+                            <em>"Crafting flavor that brings families together!"</em>
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Find Us Section -->
+        <section id="find-us" class="content-section">
+            <h2>Find Us</h2>
+
+            <div class="location-container">
+                <div class="location-details">
+                    <div class="pin-header">
+                        <div>
+                            <h3><i class="fa-solid fa-store"></i> Main Branch</h3>
+                        </div>
+                    </div>
+
+                    <p>
+                        <i class="fa-solid fa-map-pin"></i>
+                        Zone 4 Mantibugao, Manolo Fortich, Bukidnon
+                    </p>
+
+                    <p>
+                        <i class="fa-solid fa-clock"></i>
+                        Open Daily: 7:00 AM – 10:00 PM
+                    </p>
+
+                    <p>
+                        <i class="fa-solid fa-phone"></i>
+                        (088) 123-4567
+                    </p>
+                </div>
+
+                <!-- Google Maps -->
+                <div class="map-box">
+                    <iframe
+                        src="https://maps.google.com/maps?q=8.462345,124.824500&z=16&output=embed"
+                        width="100%"
+                        height="280"
+                        style="border:0;"
+                        allowfullscreen
+                        loading="lazy"
+                        title="Jabeele Main Branch Location">
+                    </iframe>
+                </div>
+            </div>
+
+            <!-- Client Login -->
+            <div class="login-container">
+                <div class="login-card">
+                    <h3><i class="fa-solid fa-user-lock"></i> Client Login</h3>
+                    <p class="login-subtext">
+                        Already a Jabeele customer? Sign in to manage your orders!
+                    </p>
+
+                    <form
+                        class="login-form"
+                        onsubmit="event.preventDefault(); alert('Logged in successfully!');"
+                    >
+                        <div class="form-group">
+                            <label>
+                                <i class="fa-solid fa-envelope"></i>
+                                Email or Phone
+                            </label>
+                            <input
+                                type="text"
+                                placeholder="Enter your email or phone"
+                                required
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label>
+                                <i class="fa-solid fa-lock"></i>
+                                Password
+                            </label>
+                            <input
+                                type="password"
+                                placeholder="Enter password"
+                                required
+                            >
+                        </div>
+
+                        <div class="login-options">
+                            <label>
+                                <input type="checkbox">
+                                Remember Me
+                            </label>
+                            <a href="#">Forgot Password?</a>
+                        </div>
+
+                        <button type="submit" class="btn login-btn">
+                            Sign In
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>
+            &copy; 2026 <strong>JABEELE</strong>.
+            All rights reserved. Bida ang Saya!
+        </p>
+    </footer>
+
+    <!-- Tab Switching JavaScript -->
+    <script>
+        const navLinks = document.querySelectorAll('#nav-menu a');
+        const sections = document.querySelectorAll('.content-section');
+        const menuToggle = document.getElementById('mobile-menu');
+        const navMenu = document.getElementById('nav-menu');
+        const goToMenuBtn = document.getElementById('go-to-menu');
+
+        function switchTab(targetId) {
+            navLinks.forEach(link => {
+                if (link.getAttribute('href').substring(1) === targetId) {
+                    link.classList.add('active');
+                } else {
+                    link.classList.remove('active');
+                }
+            });
+
+            sections.forEach(section => {
+                if (section.id === targetId) {
+                    section.classList.add('active');
+                } else {
+                    section.classList.remove('active');
+                }
+            });
+        }
+
+        navLinks.forEach(link => {
+            link.addEventListener('click', event => {
+                event.preventDefault();
+
+                const targetId = link.getAttribute('href').substring(1);
+                switchTab(targetId);
+                navMenu.classList.remove('open');
+            });
+        });
+
+        if (goToMenuBtn) {
+            goToMenuBtn.addEventListener('click', event => {
+                event.preventDefault();
+                switchTab('menu');
+            });
+        }
+
+        menuToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('open');
+        });
+    </script>
+
+</body>
+</html>
