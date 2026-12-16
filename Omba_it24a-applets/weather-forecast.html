@@ -22,6 +22,8 @@
     <div id="forecastResult"></div>
 
 <script>
+    const apiKey = "9a262c214ba051a758e71c562d21a2fe";
+
     // MANUAL CITY SEARCH
     async function getWeather() {
         const city = prompt("Enter a city name");
@@ -32,7 +34,7 @@
         }
 
         // Fixed: Added backticks around template literal
-        const url = `/api/weather?q=${encodeURIComponent(city)}`;
+        const url = `https://api.openweathermap.org/data/2.5/weather?q=${encodeURIComponent(city)}&appid=${apiKey}&units=metric`;
 
         try {
             const response = await fetch(url);
@@ -74,8 +76,8 @@
     // CURRENT WEATHER AND FIVE-DAY FORECAST
     async function getWeatherByCoordinates(latitude, longitude) {
         // Fixed: Added backticks around template literals
-        const weatherUrl = `/api/weather?lat=${latitude}&lon=${longitude}`;
-        const forecastUrl = `/api/weather?type=forecast&lat=${latitude}&lon=${longitude}`;
+        const weatherUrl = `https://api.openweathermap.org/data/2.5/weather?lat=${latitude}&lon=${longitude}&appid=${apiKey}&units=metric`;
+        const forecastUrl = `https://api.openweathermap.org/data/2.5/forecast?lat=${latitude}&lon=${longitude}&appid=${apiKey}&units=metric`;
 
         try {
             // CURRENT WEATHER
